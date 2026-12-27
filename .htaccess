@@ -1,0 +1,34 @@
+# VERS: 21.0515
+
+DirectoryIndex idx.htm
+Options -Indexes
+
+AddHandler server-parsed .htm .ssi
+
+# RewriteEngine on
+# RewriteRule ^\/*$        https://kazka.cc  [L,R=302]
+# RewriteRule (.*)         %{REQUEST_URI}    [L,R=301]
+
+
+DirectoryIndex idx.htm
+Options -Indexes
+AddHandler server-parsed .htm .ssi
+AddHandler cgi-script .pl .py
+Options +ExecCGI -MultiViews
+
+### www.jbarker.com/blog/2011/resource-interpreted-font-transferred-mime-type
+# AddType font/truetype ttf  # не использую в этом проекте сторонние шрифты
+
+RewriteEngine on
+
+# ТОЛЬКО ДЛЯ СЕРВЕРА! -- SSL & WWW
+RewriteCond %{HTTPS} !on [OR]
+RewriteCond %{HTTP_HOST} ^www\.
+RewriteRule (.*) https://kazka.org.ua%{REQUEST_URI} [L,R=301]
+
+# ЗАКРЫВАТЬ СЛЭШЕМ адреса без расширений
+# RewriteBase /
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{REQUEST_URI} !(.*)/$
+# RewriteRule ^(.*[^/])$ $1/ [L,R=301]
+

@@ -1,0 +1,38 @@
+/*!
+	common.css
+*/
+
+.form-control::-webkit-input-placeholder {
+  color: #a1a0aa;
+  opacity: 1;
+}
+
+.form-control::-moz-placeholder {
+  color: #a1a0aa;
+  opacity: 1;
+}
+
+.form-control:-ms-input-placeholder {
+  color: #a1a0aa;
+  opacity: 1;
+}
+
+.form-control::-ms-input-placeholder {
+  color: #a1a0aa;
+  opacity: 1;
+}
+
+.form-control::placeholder {
+  color: #a1a0aa;
+  opacity: 1;
+}
+
+.btn-outline-dark {
+  background-color: white;
+}
+
+.btn-outline-dark:hover {
+  color: #fff;
+  background-color: #343a40;
+  border-color: #343a40;
+}

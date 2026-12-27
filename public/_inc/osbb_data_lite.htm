@@ -1,0 +1,37 @@
+	<table class="table mt-5">
+		<tbody>
+		<tr>
+			<th scope="row">Код</th>
+			<td><!--#echo var='OSBB_REGID'--></td>
+		</tr>
+		<tr>
+			<th scope="row">Адреса</th>
+			<td>Україна, 03145, місто Київ, вул. Лебедєва Академіка, будинок 1, корпус <!--#echo var='OSBB_ID'--></td>
+		</tr>
+		<tr>
+			<th scope="row">Діяльність</th>
+			<td>81.10 Комплексне обслуговування об'єктів</td>
+		</tr>
+		<tr>
+			<th scope="row">Дата реєстрації</th>
+			<td><!--#echo var='OSBB_REG'--></td>
+		</tr>
+		<tr>
+			<th scope="row">Керівник</th>
+			<td><!--#echo var='OSBB_HEAD'--></td>
+		</tr>
+		<tr>
+			<th scope="row">Телефони</th>
+			<td><!--#echo var='OSBB_TEL'--></td>
+		</tr>
+		<tr>
+			<th scope="row">E-mail</th>
+			<td><script>'<!--#echo var="OSBB_EML2"-->'.printAddr('osbb', '<!--#echo var="OSBB_EML1"-->', '<!--#echo var="OSBB_EML3"-->');</script></td>
+		</tr>
+		<tr>
+			<th scope="row">Статут</th>
+			<td><a href="/osbb<!--#echo var='OSBB_ID'-->/docs/osbb<!--#echo var='OSBB_ID'-->_statut.pdf" target="_blank">osbb<!--#echo var='OSBB_ID'-->_statut.pdf</a></td>
+		</tr>
+		</tbody>
+	</table>
+
